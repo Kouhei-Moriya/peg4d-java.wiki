@@ -21,7 +21,6 @@
 * \#This
 * \#Super
 * \#Name
-* \#VariadicParameter
 * \#Empty //空文など
 
 
@@ -214,6 +213,8 @@ a.b(c) という式をApply、Methodのどちらに取るかは言語による�
 * \#VarDeclStmt(List\<Annotation\>, Type, List\<VarDecl\>)
 * \#VarDecl(Name, Expr@Initializer?)
 * \#Parameter(List\<Annotation\>, Type, Name, Expr@Initializer?)
+* \#Parameter(List\<Annotation\>, Type, Field, null) //Receiver Parameter
+* \#VariadicParameter(List\<Annotation\>, Type, Name, Expr@Initializer?)
 * \#FuncDecl(List\<Annotation\>, Type, Name, List\<Type@TypeParams\>, List\<Parameter@Parameters\>, List\<Type@Exceptions\>, Block)
 * \#FuncDecl(List\<Annotation\>, Type, Name, List\<Type@TypeParams\>, List\<Name\>, List\<Type@Exceptions\>, Block)
 * \#Class(List\<Annotation\>, Name, List\<Type@TypeParams\>, List\<Type@SuperClasses\>, List\<Type@Interfaces\>, Block)
