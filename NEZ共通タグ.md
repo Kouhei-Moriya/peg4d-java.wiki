@@ -22,6 +22,8 @@
 * \#Super
 * \#Name
 * \#VariadicParameter
+* \#Empty //空文など
+
 
 # 配列とハッシュ
 * \#Array(Expr*)
@@ -203,8 +205,10 @@ a.b(c) という式をApply、Methodのどちらに取るかは言語による�
 * \#Default(Block)
 * \#Try(Block, List\<Cache\>, Else, Finally)
 * \#Catch(Type?, Name, Block)
+* \#Throw(Expr)
 * \#Goto(Name)
 * \#Label(Name, Block?)
+* \#Assert(Expr@Assertion, Expr@Message?)
 
 # 定義
 * \#VarDeclStmt(List\<Annotation\>, Type, List\<VarDecl\>)
