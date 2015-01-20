@@ -203,6 +203,8 @@ a.b(c) という式をApply、Methodのどちらに取るかは言語による�
 * \#Default(Block)
 * \#Try(Block, List\<Cache\>, Else, Finally)
 * \#Catch(Type?, Name, Block)
+* \#Goto(Name)
+* \#Label(Name, Block?)
 
 # 定義
 * \#VarDeclStmt(List\<Annotation\>, Type, List\<VarDecl\>)
